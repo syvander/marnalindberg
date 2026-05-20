@@ -1,0 +1,54 @@
+---
+import Base from "../../layouts/Base.astro";
+
+const articles = [
+  {
+    slug: "what-is-the-boel-method",
+    title: "What is the Boel Method? An Introduction to AcuNova",
+    summary: "The Boel Method is a microsystem acupuncture protocol developed at the Boel Acupuncture School in Denmark. Here is what makes it distinct from generalized TCM.",
+    date: "2026-05-21",
+  },
+  {
+    slug: "eye-acupuncture-treatment-overview",
+    title: "Eye Acupuncture Treatment: An Overview of Methods",
+    summary: "Eye acupuncture is not one technique but several. This piece walks through scalp acupuncture, microsystem points, and the orbital-area methods used for vision conditions.",
+    date: "2026-05-21",
+  },
+  {
+    slug: "acupuncture-for-amd",
+    title: "Acupuncture for AMD: Treatment Options for Wet and Dry Forms",
+    summary: "Age-related macular degeneration responds differently to complementary care depending on form. A careful look at what acupuncture protocols target and what to expect.",
+    date: "2026-05-21",
+  },
+  {
+    slug: "glaucoma-acupuncture-support",
+    title: "Glaucoma Support: Acupuncture Alongside Conventional Eye Drops",
+    summary: "Glaucoma is managed pharmacologically. Where does acupuncture fit, and what realistic role can complementary protocols play alongside intraocular pressure-lowering medication?",
+    date: "2026-05-21",
+  },
+  {
+    slug: "how-acunova-works",
+    title: "How AcuNova Works: The Microsystem Approach",
+    summary: "AcuNova relies on reflex points on the hands and feet rather than only meridian points on the trunk. Here is how the microsystem logic differs from classical TCM.",
+    date: "2026-05-21",
+  },
+];
+---
+<Base
+  title="Articles — Marna Lindberg on Boel Method, AcuNova & Eye Acupuncture"
+  description="Articles by Marna Lindberg on the Boel Method, AcuNova, and acupuncture for AMD, AION, retinitis pigmentosa, and glaucoma."
+>
+  <h1>Articles</h1>
+  <p>
+    Long-form writing on the Boel Method, AcuNova, and the conditions where they have their strongest specialization. All articles are informational and carry a complementary-care disclaimer.
+  </p>
+
+  {articles.map((a) => (
+    <article class="article-card">
+      <h3><a href={`/articles/${a.slug}/`}>{a.title}</a></h3>
+      <p class="meta">{a.date}</p>
+      <p>{a.summary}</p>
+      <p><a href={`/articles/${a.slug}/`}>Read more &rarr;</a></p>
+    </article>
+  ))}
+</Base>

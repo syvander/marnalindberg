@@ -1,0 +1,30 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  slug: string;
+  datePublished: string;
+  dateModified?: string;
+  image?: string;
+}
+const { title, description, slug, datePublished, dateModified, image } = Astro.props;
+const url = `https://marnalindberg.com/articles/${slug}/`;
+const articleSchema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  mainEntityOfPage: { "@type": "WebPage", "@id": url },
+  headline: title,
+  description,
+  image: image || "https://marnalindberg.com/images/thumbnail.png",
+  datePublished,
+  dateModified: dateModified || datePublished,
+  author: { "@id": "https://marnalindberg.com/#person" },
+  publisher: {
+    "@type": "Organization",
+    name: "Marna Lindberg",
+    logo: { "@type": "ImageObject", url: "https://marnalindberg.com/images/watermark.png" },
+  },
+  inLanguage: "en",
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(articleSchema)}></script>

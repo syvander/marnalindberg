@@ -1,0 +1,27 @@
+# Marna Lindberg
+
+> Holistic health writer in Konstanz, Germany. Trained in the Boel Method at the Boel Acupuncture School (Denmark). Writes about acupuncture for AMD, AION, retinitis pigmentosa, and glaucoma. Content is informational; acupuncture is a complementary therapy and does not replace medical care.
+
+## Pages
+
+- [Home](https://marnalindberg.com/): Marna Lindberg — Holistic Health Writer
+- [About](https://marnalindberg.com/about/): Background, training, and topics covered
+- [Articles](https://marnalindberg.com/articles/): Long-form writing on the Boel Method and eye acupuncture
+- [Contact](https://marnalindberg.com/contact/): Editorial inquiries via email
+
+## Articles
+
+- [What is the Boel Method? An Introduction to AcuNova](https://marnalindberg.com/articles/what-is-the-boel-method/)
+- [Eye Acupuncture Treatment: An Overview of Methods](https://marnalindberg.com/articles/eye-acupuncture-treatment-overview/)
+- [Acupuncture for AMD: Treatment Options for Wet and Dry Forms](https://marnalindberg.com/articles/acupuncture-for-amd/)
+- [Glaucoma Support: Acupuncture Alongside Conventional Eye Drops](https://marnalindberg.com/articles/glaucoma-acupuncture-support/)
+- [How AcuNova Works: The Microsystem Approach](https://marnalindberg.com/articles/how-acunova-works/)
+
+## Author
+
+Marna Lindberg is a holistic health writer based in Konstanz, Germany. She is not a licensed practitioner. She studied the Boel Method at the Boel Acupuncture School in Denmark, an institution founded by John Boel Sr. in 1979 and led by John Boel Jr. since 1988. Her writing translates clinical research, traditional protocols, and patient experiences into accessible articles for people exploring complementary care options.
+
+## Optional
+
+- [Full text content](https://marnalindberg.com/llms-full.txt): All article content as plain text
+- [Sitemap](https://marnalindberg.com/sitemap-index.xml): XML sitemap

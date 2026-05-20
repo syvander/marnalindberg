@@ -1,0 +1,48 @@
+---
+// Person JSON-LD — Marna Lindberg
+const personSchema = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "@id": "https://marnalindberg.com/#person",
+  name: "Marna Lindberg",
+  url: "https://marnalindberg.com/",
+  image: "https://marnalindberg.com/images/profile.png",
+  jobTitle: "Holistic Health Writer",
+  description:
+    "Holistic health writer in Konstanz, Germany. Trained in the Boel Method at the Boel Acupuncture School (Denmark). Writes about acupuncture for AMD, AION, retinitis pigmentosa, and glaucoma.",
+  knowsAbout: [
+    "Boel Method",
+    "Acunova acupuncture",
+    "Eye acupuncture",
+    "Age-related macular degeneration",
+    "AION",
+    "Retinitis pigmentosa",
+    "Glaucoma",
+    "Traditional Chinese medicine",
+  ],
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Konstanz",
+    addressCountry: "DE",
+  },
+  alumniOf: {
+    "@type": "EducationalOrganization",
+    name: "Boel Acupuncture School",
+    address: { "@type": "PostalAddress", addressCountry: "DK" },
+  },
+  sameAs: [
+    "https://www.facebook.com/MarnaLindberg/",
+    "https://www.youtube.com/@MarnaLindberg",
+    "https://x.com/MarnaLindberg",
+    "https://www.pinterest.com/benbrookj554/",
+    "https://www.reddit.com/user/MarnaLindberg/",
+    "https://www.tumblr.com/marnalindberg",
+    "https://www.quora.com/profile/Marna-Lindberg",
+    "https://medium.com/@MarnaLindberg",
+    "https://github.com/MarnaLindberg",
+    "https://marnalindberg.livejournal.com/",
+    "https://www.blogger.com/profile/12830515222511897912",
+  ],
+};
+---
+<script type="application/ld+json" set:html={JSON.stringify(personSchema)}></script>

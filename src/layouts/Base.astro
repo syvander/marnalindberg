@@ -1,0 +1,86 @@
+---
+import PersonSchema from "../components/PersonSchema.astro";
+import "../styles/global.css";
+
+interface Props {
+  title: string;
+  description: string;
+  canonical?: string;
+  ogImage?: string;
+  type?: "website" | "article";
+}
+const { title, description, canonical, ogImage, type = "website" } = Astro.props;
+const canonicalUrl = canonical || new URL(Astro.url.pathname, "https://marnalindberg.com/").toString();
+const fullOgImage = ogImage || "https://marnalindberg.com/images/banner.png";
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonicalUrl} />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  <meta property="og:type" content={type} />
+  <meta property="og:url" content={canonicalUrl} />
+  <meta property="og:image" content={fullOgImage} />
+  <meta property="og:site_name" content="Marna Lindberg" />
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={title} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={fullOgImage} />
+
+  <!-- Bing Webmaster verify (placeholder — replace with real meta when Niels provides) -->
+  <!-- <meta name="msvalidate.01" content="REPLACE_WITH_BING_CODE" /> -->
+
+  <link rel="icon" type="image/png" href="/images/watermark.png" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+
+  <PersonSchema />
+  <slot name="head" />
+</head>
+<body>
+  <header class="site">
+    <div class="inner">
+      <a href="/" class="brand">Marna Lindberg</a>
+      <nav>
+        <a href="/articles/">Articles</a>
+        <a href="/about/">About</a>
+        <a href="/contact/">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <slot />
+  </main>
+
+  <footer class="site">
+    <div class="inner">
+      <p class="social-links">
+        <strong>Find me elsewhere:</strong>
+        <a href="https://medium.com/@MarnaLindberg" rel="me">Medium</a> ·
+        <a href="https://x.com/MarnaLindberg" rel="me">X</a> ·
+        <a href="https://www.youtube.com/@MarnaLindberg" rel="me">YouTube</a> ·
+        <a href="https://www.facebook.com/MarnaLindberg/" rel="me">Facebook</a> ·
+        <a href="https://www.tumblr.com/marnalindberg" rel="me">Tumblr</a> ·
+        <a href="https://www.pinterest.com/benbrookj554/" rel="me">Pinterest</a> ·
+        <a href="https://www.reddit.com/user/MarnaLindberg/" rel="me">Reddit</a> ·
+        <a href="https://www.quora.com/profile/Marna-Lindberg" rel="me">Quora</a> ·
+        <a href="https://www.blogger.com/profile/12830515222511897912" rel="me">Blogger</a> ·
+        <a href="https://marnalindberg.livejournal.com/" rel="me">LiveJournal</a> ·
+        <a href="https://github.com/MarnaLindberg" rel="me">GitHub</a>
+      </p>
+      <p>© {new Date().getFullYear()} Marna Lindberg. Holistic Health Writer · Konstanz, Germany.</p>
+      <p class="disclaimer">All content is informational. Acupuncture is a complementary therapy and does not replace medical care.</p>
+    </div>
+  </footer>
+</body>
+</html>
